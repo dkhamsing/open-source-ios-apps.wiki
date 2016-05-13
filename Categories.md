@@ -43,4 +43,4 @@ reactivecocoa
 viper
 ```
 
-To create a new category, please consult open an issue https://github.com/dkhamsing/open-source-ios-apps/issues
+To create a new category, please open an issue https://github.com/dkhamsing/open-source-ios-apps/issues
