@@ -1,4 +1,4 @@
-Log of when stars were updated
+Log of when GitHub stars were updated
 
 ⭐  
 
