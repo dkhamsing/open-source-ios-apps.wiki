@@ -6,6 +6,7 @@ appcelerator
 apple-tv
 apple-watch
 browser
+calculator
 calendar
 communication
 conference
