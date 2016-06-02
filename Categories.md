@@ -29,6 +29,7 @@ official
 parse
 reactive-programming
 realm
+researchkit
 sample
 security
 social
