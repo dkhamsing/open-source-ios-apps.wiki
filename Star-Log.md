@@ -2,5 +2,6 @@ Log of when GitHub stars were updated
 
 ⭐  
 
-- [ ] Next update Jul 2016
+- [ ] Next update: September 2016
+- [x] July
 - [x] May
