@@ -37,19 +37,19 @@ To delete an app, add the value **archive** to the `tags` field (more [info](htt
 
 ```js
 {
-		"title": "App name",
-		"category": ["github", "parse"],
-		"description": "Describe what this app does",
-		"source": "https://github.com/user/repo",
-		"homepage": "https://awesome-url",
-		"itunes": "https://itunes.apple.com/app/id1234567890",		
-                "license": "mit",
-		"lang": "zho",     
-		"stars": 200,     
-		"tags": ["swift"],
-		"screenshots": ["http://something.com/image.png", "http://something.com/image2.png"],
-                "date_added": Aug 6 2016,
-                "suggested_by": "@github_username"
+  "title": "App name",
+  "category": ["github", "parse"],
+  "description": "Describe what this app does",
+  "source": "https://github.com/user/repo",
+  "homepage": "https://awesome-url",
+  "itunes": "https://itunes.apple.com/app/id1234567890",		
+  "license": "mit",
+  "lang": "zho",     
+  "stars": 200,     
+  "tags": ["swift"],
+  "screenshots": ["http://something.com/image.png", "http://something.com/image2.png"],
+  "date_added": Aug 6 2016,
+  "suggested_by": "@github_username"
 }
 ```
 
