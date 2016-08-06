@@ -11,7 +11,7 @@ A new entry should update **contents.json** with this format:
 ```js
 {
             "title": "Name of the app",
-            "category": "Category name",
+            "category": "Category id",
             "description": "What this app does",
             "source": "Link to source, usually GitHub",
             "screenshots": ["http://something.com/image.png"],
@@ -53,9 +53,9 @@ To delete an app, add the value **archive** to the `tags` field (more [info](htt
 }
 ```
 
-- `category`: Use an approved category from this list  https://github.com/dkhamsing/open-source-ios-apps/wiki/Categories
-
-- `category`: An app can belong to more than one category, in that case use a list format in the example above
+- `category`: 
+  - Use an approved category from this list  https://github.com/dkhamsing/open-source-ios-apps/wiki/Categories
+  - An app can belong to more than one category, in that case use a list format in the example above
 
 - `itunes`: Link to App Store
 
@@ -69,7 +69,7 @@ To delete an app, add the value **archive** to the `tags` field (more [info](htt
 	- Good: https://itunes.apple.com/gb/app/closebox-find-closest-postbox/id556364813
 	- Bad:  https://itunes.apple.com/app/closebox-find-closest-postbox/id556364813
 
-- `lang`: App language in the form of ISO 639-2 code https://en.wikipedia.org/wiki/List_of_ISO_639-2_codes
+- `lang`: If the app is not in English, use ISO 639-2 language code https://en.wikipedia.org/wiki/List_of_ISO_639-2_codes
 
 - `license`: Please use the `key` name from https://developer.github.com/v3/licenses/ (use `other` if license info missing)
 
