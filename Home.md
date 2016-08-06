@@ -48,7 +48,7 @@ To delete an app, add the value **archive** to the `tags` field (more [info](htt
   "stars": 200,     
   "tags": ["swift"],
   "screenshots": ["http://a.com/image1.png", "http://a.com/image2.png"],
-  "date_added": Aug 6 2016,
+  "date_added": "Aug 6 2016",
   "suggested_by": "@github_username"
 }
 ```
