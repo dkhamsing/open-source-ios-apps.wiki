@@ -6,3 +6,10 @@ Log of when GitHub stars were updated
 - [x] Aug
 - [x] July
 - [x] May
+
+---
+
+Reminders
+
+- Fork projects
+- Update categories
