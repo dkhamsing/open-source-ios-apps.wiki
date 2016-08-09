@@ -13,3 +13,4 @@ Reminders
 
 - Fork projects
 - Update categories
+- Get last commit date 
