@@ -1,4 +1,4 @@
-Here is a list of category ids to use in the `category` field when adding a new entry on `open-source-ios-apps`:
+Here is a list of category ids to use in the `category` field when adding a new entry on `open-source-ios-apps` (updated April 2017):
 
 ```
 3d-touch
@@ -13,6 +13,7 @@ calculator
 calendar
 clock
 clone
+cocos2d
 communication
 conference
 content
@@ -35,8 +36,13 @@ location
 media
 misc
 news
+news-api
+notes
 official
 parse
+password
+photo
+rss
 reactive-programming
 realm
 researchkit
