@@ -11,7 +11,7 @@ A new entry should update **contents.json** with this format:
 ```js
 {
             "title": "Name of the app",
-            "category-ids": "Category id",
+            "category-ids": ["category-id"],
             "description": "What this app does",
             "source": "Link to source, usually GitHub",
             "screenshots": ["http://something.com/image.png"],
