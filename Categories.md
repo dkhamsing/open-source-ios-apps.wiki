@@ -1,4 +1,4 @@
-Here is a list of category ids to use in the `category` field when adding a new entry on `open-source-ios-apps` (updated April 2017):
+Here is a list of category ids to use in the `category` field when adding a new entry on `open-source-ios-apps` (updated September 2017):
 
 ```
 3d-touch
@@ -14,14 +14,15 @@ calendar
 clock
 clone
 cocos2d
+color
 communication
-conference
 content
 content-blocking
 core-data
 developer
 education
 emulator
+event
 extension
 finance
 firebase
@@ -31,8 +32,10 @@ game
 github
 hacker-news
 health
+ionic
 keyboard
 location
+mastodon
 media
 misc
 news
@@ -43,9 +46,12 @@ parse
 password
 photo
 rss
+react-native
 reactive-programming
+reactivecocoa
 realm
 researchkit
+rxswift
 sample
 scan
 security
@@ -56,14 +62,10 @@ text
 timer
 today
 travel
+viper
 video
 weather
 xamarin
-ionic
-react-native
-reactivecocoa
-rxswift
-viper
 ```
 
 To create a new category, please open an issue https://github.com/dkhamsing/open-source-ios-apps/issues
