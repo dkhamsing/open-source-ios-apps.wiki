@@ -1,7 +1,8 @@
-Here is a list of category ids to use in the `category` field when adding a new entry on `open-source-ios-apps` (updated September 2017):
+Here is a list of category ids to use in the `category` field when adding a new entry on `open-source-ios-apps` (updated Feb 2018):
 
 ```
 3d-touch
+animoji
 appcelerator
 apple-tv
 apple-watch
@@ -55,6 +56,7 @@ rxswift
 sample
 scan
 security
+shopping
 social
 spritekit
 tasks
