@@ -12,6 +12,7 @@ A new entry should update **contents.json** with this format:
 {
             "title": "Name of the app",
             "category-ids": ["category-id"],
+            "tags": ["swift"],
             "description": "What this app does",
             "source": "Link to source, usually GitHub",
             "screenshots": ["http://something.com/image.png"],
