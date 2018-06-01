@@ -8,6 +8,8 @@ Thanks 😄
 
 A new entry should update **contents.json** with this format:
 
+Please no emojis in descriptions. 
+
 ```js
 {
             "title": "Name of the app",
@@ -25,8 +27,7 @@ Feel free to cut and paste :scissors:
 
 ## New category
 
-Please [open an issue](https://github.com/dkhamsing/open-source-ios-apps/issues) and contact
-@dkhamsing, @kvnbautista or @scribblemaniac.
+Please [open an issue](https://github.com/dkhamsing/open-source-ios-apps/issues).
 
 ## Delete app
 
