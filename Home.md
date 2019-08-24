@@ -12,14 +12,15 @@ Please no emojis in descriptions.
 
 ```js
 {
-            "title": "Name of the app",
-            "category-ids": ["category-id"],
-            "tags": ["swift"],
-            "description": "What this app does",
-            "source": "Link to source, usually GitHub",
-            "screenshots": ["http://something.com/image.png"],
-            "date_added": "Aug 6 2016",
-            "suggested_by": "@github_username"
+	"title": "Name of the app",
+	"category-ids": ["category-id"],
+	"tags": ["swift"],
+	"description": "What this app does",
+	"source": "Link to source, usually GitHub",
+	"screenshots": ["http://something.com/image.png"],
+	"license": "mit",
+	"date_added": "Aug 6 2016",
+	"suggested_by": "@github_username"
 }
 ```
 
